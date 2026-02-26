@@ -1,0 +1,172 @@
+@import url('https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playwrite+GB+S:ital,wght@0,100..400;1,100..400&display=swap');
+
+body {
+    font-family:'Playwrite GB S', cursive;
+    background-image: url("./images/bg-certificate.png") ;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size:cover;
+    background-attachment: fixed;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+header {
+    width: 100%;
+    display: flex;
+    justify-content: space-evenly; /* Space logos evenly */
+    align-items: center; /* Center logos vertically */
+    padding-top: 20px; /* Add some padding */ /* Optional: Semi-transparent background */
+}
+
+header img {
+    height: 70px;
+}
+
+.container {
+    display: flex;
+    justify-content: space-between;
+    align-items:center;
+    flex-wrap: wrap;
+    width: 90%;
+    margin-top: 20px;
+}
+
+.text-block {
+    flex: 1; /* Take up available space */
+    padding: 20px;
+    border-radius: 8px;
+    color: black; /* Text color for the text block */
+}
+.iframe-video {
+    width: 500px;
+    height: 300px;
+    aspect-ratio: 16 / 9;
+}
+/* Style the select element */
+#mySelect {
+    width: 120px;                /* Set width */
+    height: 36px;               /* Set height */
+    font-family: Arial, sans-serif; /* Font style */
+    font-size: 16px;            /* Font size */
+    color: #333;                /* Text color */
+    background-color: #f0f0f0;  /* Background color */
+    border: 1px solid #ccc;     /* Border */
+    border-radius: 6px;         /* Rounded corners */
+    padding: 4px;               /* Padding */
+    cursor: pointer;            /* Pointer cursor on hover */
+}
+
+/* Style for options */
+#mySelect option {
+    padding: 6px;              /* Padding inside options (not always supported) */
+}
+
+.form-block {
+    flex: 1; /* Take up available space */
+    padding: 20px;
+    border-radius: 8px;
+}
+
+input {
+    padding: 10px;
+    margin: 10px;
+    border-radius: 6px;
+}
+#userEmail {
+    display: none;
+}
+
+button {
+    padding: 10px 20px;
+    background-color: #007BFF;
+    color: white;
+    border: none;
+    cursor: pointer;
+    border-radius: 6px;
+}
+
+button:hover {
+    background-color: #0056b3;
+}
+
+#download-btn{
+    margin: auto;
+}
+.bottom-text {
+    font-family: 'Great Vibes',cursive;
+    font-size: 1.4em;
+    bottom: 0;
+    margin : auto;
+    margin-top: 10px;
+    text-align: center;
+}
+@media (max-width:1086px) {
+    .container {
+        width: 95%;
+    }
+}
+
+@media (max-width:830px) {
+    .iframe-video {
+        width: 400px;
+        height: 250px;
+    }
+}
+
+@media (max-width:763px) {
+    header img {
+        height: 60px;
+    }
+    .container {
+         width: 100%;
+    }
+}
+
+@media (max-width:600px) {
+    header img {
+        height: 50px;
+    }
+    .iframe-video {
+        width: 350px;
+        height: 200px;
+    }
+}
+
+@media (max-width:500px) {
+    header img {
+        height: 40px;
+    }
+}
+
+@media (max-width:430px) {
+    header img {
+        height: 35px;
+    }
+    .text-block {
+        padding-left: 10px;
+        padding-right: 10px;
+    }
+}
+
+@media (max-width:350px) {
+    header img {
+        height: 30px;
+    }
+    .iframe-video {
+        width: 100%;
+    }
+}
+
+@media (max-width:250px) {
+    header img {
+        height: 25px;
+    }
+    .form-block {
+        padding-left: 0px;
+        padding-right: 0px;
+    }
+}

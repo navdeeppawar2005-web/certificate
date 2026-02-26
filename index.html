@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>national science day Certificate</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" href="ethiccraft-logo.ico" type="image/x-icon">
+</head>
+
+<body>
+    <header>
+        <img src="./images/du.png" alt="Ethiccraft Logo">
+        <img src="./images/iskcon.png" alt="Ethiccraft Logo">
+        <img src="./images/ministry.png" alt="pi Logo">
+        <img src="./images/ethiccraft.png" alt="Ethiccraft Logo">
+
+    </header>
+    <div class="container">
+        <div class="text-block">
+            <h2>Thank You for attending - national science day </h2>
+            <p>Imagination is more important than knowledge.</p>
+            <iframe class="iframe-video" src="https://www.youtube.com/embed/rGTzi_Ka1YM"
+                title="national science day 2024 Highlights | Making India Addiction Free | Chief Guest Rajat Sharma India TV"
+                frameborder="0"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerpolicy="strict-origin-when-cross-origin" allowfullscreen>
+            </iframe>
+        </div>
+        <div class="form-block">
+
+            <h2>Get your certificate</h2>
+            <select id="mySelect">
+                <option value="1">Participation</option>
+                <option value="2">Volunteer</option>
+            </select>
+            <form id="nameForm">
+                <input type="text" id="userName" placeholder="Enter your name"  />
+                <input type="email" id="userEmail" placeholder="Enter your email" />
+                <button type="submit">Get Certificate</button>
+            </form>
+            <canvas id="certificateCanvas" width="2000" height="1330" style="display:none;"></canvas>
+        </div>
+    </div>
+    <button id="downloadBtn" style="display:none;">Download Certificate</button>
+
+    <p class="bottom-text">national science day@navdeep</p>
+
+    <script type="module" src="script.js"></script>
+</body>
+
+</html>
